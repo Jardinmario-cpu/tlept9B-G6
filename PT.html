@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+
+  <style>
+    body {
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    #main {
+      font-family: Georgia, serif;
+      font-size: 2vw;
+      font-weight: bold;
+      text-align: center;
+      background-color: rgba(254, 128, 31, 0.85);
+      padding: 12px;
+      border-radius: 8px;
+      margin: 8vw auto 2vw auto;
+      width: 40%;
+    }
+
+    .gallery-box {
+      width: 80%;
+      margin: auto;
+      border: 2px solid #FE801F;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    summary {
+      background-color: #FE801F;
+      padding: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .image-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px;
+      background-color: rgba(254, 128, 31, 0.8);
+    }
+
+    .image-gallery img {
+      width: 28vw;
+      height: 18vw;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1 id="main">My Image Gallery</h1>
+
+<details class="gallery-box" open>
+  <summary>Open Gallery</summary>
+
+  <div class="image-gallery">
+    <img src="1.jpg.jpg">
+<img src="2.jpg.jpg">
+<img src="3.jpg.png">
+<img src="4.jpg.jpg">
+<img src="5.jpg.jpg">
+<img src="6.jpg.jpg">
+  </div>
+
+</details>
+
+</body>
+</html>
